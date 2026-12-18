@@ -535,75 +535,53 @@ e^{\frac{\sigma^2\,t^2+2\,\mu\,t}{2}}\]</span></p>
 <p><span class="math display">\[\mathtt{(\textit{%o}_{44})}\quad
 e^{\frac{\sigma^2\,t^2+2\,\mu\,t}{2}}\]</span></p>
 </div>
-<div id="exponential-distribution" class="section level3">
-<h3>Exponential Distribution</h3>
-<pre class="maxima"><code>(%i45) expo(x) := unit_step(x) * lambda * exp(-lambda * x);</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{45})}\quad
-\textit{expo}\left(x\right):=\textit{unit\_step}\left(x\right)\,\lambda\,\exp
-\left(-\lambda\,x\right)\]</span></p>
-<pre class="maxima"><code>(%i46) assume(lambda &gt; 0)$
-(%i47) area(expo(x));</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{47})}\quad
-\lambda\,\int_{ -\infty }^{\infty }{\Theta\left(x\right)\,e^ {-
-\left(x\,\lambda\right) }\;dx}\]</span></p>
-<pre class="maxima"><code>(%i48) mean(expo(x));</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{48})}\quad
-\lambda\,\int_{ -\infty }^{\infty }{x\,\Theta\left(x\right)\,e^ {-
-\left(x\,\lambda\right) }\;dx}\]</span></p>
-<pre class="maxima"><code>(%i49) variance(expo(x));</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{49})}\quad
-\lambda\,\int_{ -\infty }^{\infty }{x^2\,\Theta\left(x\right)\,e^ {-
-\left(x\,\lambda\right) }\;dx}-\lambda^2\,\left(\int_{ -\infty }^{\infty
-}{x\,\Theta\left(x\right)\,e^ {- \left(x\,\lambda\right)
-}\;dx}\right)^2\]</span></p>
-</div>
 </div>
 </div>
 <div id="matrices" class="section level1">
 <h1>Matrices</h1>
-<pre class="maxima"><code>(%i50) m: matrix([0, 1, a], [1, 0, 1], [1, 1, 0]);</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{50})}\quad
+<pre class="maxima"><code>(%i45) m: matrix([0, 1, a], [1, 0, 1], [1, 1, 0]);</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{45})}\quad
 \begin{pmatrix}0 &amp; 1 &amp; a \\ 1 &amp; 0 &amp; 1 \\ 1 &amp; 1 &amp;
 0 \\ \end{pmatrix}\]</span></p>
-<pre class="maxima"><code>(%i51) transpose(m);</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{51})}\quad
+<pre class="maxima"><code>(%i46) transpose(m);</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{46})}\quad
 \begin{pmatrix}0 &amp; 1 &amp; 1 \\ 1 &amp; 0 &amp; 1 \\ a &amp; 1 &amp;
 0 \\ \end{pmatrix}\]</span></p>
-<pre class="maxima"><code>(%i52) determinant(m);</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{52})}\quad
+<pre class="maxima"><code>(%i47) determinant(m);</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{47})}\quad
 a+1\]</span></p>
-<pre class="maxima"><code>(%i53) f: invert(m), detout;</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{53})}\quad
+<pre class="maxima"><code>(%i48) f: invert(m), detout;</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{48})}\quad
 \frac{\begin{pmatrix}-1 &amp; a &amp; 1 \\ 1 &amp; -a &amp; a \\ 1 &amp;
 1 &amp; -1 \\ \end{pmatrix}}{a+1}\]</span></p>
-<pre class="maxima"><code>(%i54) m . f;</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{54})}\quad
+<pre class="maxima"><code>(%i49) m . f;</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{49})}\quad
 \begin{pmatrix}0 &amp; 1 &amp; a \\ 1 &amp; 0 &amp; 1 \\ 1 &amp; 1 &amp;
 0 \\ \end{pmatrix}\cdot \left(\frac{\begin{pmatrix}-1 &amp; a &amp; 1 \\
 1 &amp; -a &amp; a \\ 1 &amp; 1 &amp; -1 \\
 \end{pmatrix}}{a+1}\right)\]</span></p>
-<pre class="maxima"><code>(%i55) expand(%);</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{55})}\quad
+<pre class="maxima"><code>(%i50) expand(%);</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{50})}\quad
 \begin{pmatrix}\frac{a}{a+1}+\frac{1}{a+1} &amp; 0 &amp; 0 \\ 0 &amp;
 \frac{a}{a+1}+\frac{1}{a+1} &amp; 0 \\ 0 &amp; 0 &amp;
 \frac{a}{a+1}+\frac{1}{a+1} \\ \end{pmatrix}\]</span></p>
-<pre class="maxima"><code>(%i56) factor(%);</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{56})}\quad
+<pre class="maxima"><code>(%i51) factor(%);</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{51})}\quad
 \begin{pmatrix}1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp;
 1 \\ \end{pmatrix}\]</span></p>
 </div>
 <div id="if-then-else" class="section level1">
 <h1>If-then-else</h1>
-<pre class="maxima"><code>(%i57) x: 1234;</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{57})}\quad
+<pre class="maxima"><code>(%i52) x: 1234;</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{52})}\quad
 1234\]</span></p>
-<pre class="maxima"><code>(%i58) y: 2345;</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{58})}\quad
+<pre class="maxima"><code>(%i53) y: 2345;</code></pre>
+<p><span class="math display">\[\mathtt{(\textit{%o}_{53})}\quad
 2345\]</span></p>
-<pre class="maxima"><code>(%i59) if x &gt; y
+<pre class="maxima"><code>(%i54) if x &gt; y
   then x
   else y;</code></pre>
-<p><span class="math display">\[\mathtt{(\textit{%o}_{59})}\quad
+<p><span class="math display">\[\mathtt{(\textit{%o}_{54})}\quad
 2345\]</span></p>
 </div>
 

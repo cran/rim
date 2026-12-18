@@ -1,6 +1,6 @@
-974b238ad29e68fe2359171c1f7aac47 *DESCRIPTION
+0a35717c0d9fabbf1787133212fbc4cd *DESCRIPTION
 14edea271df787cd9353492ba44e1c3f *NAMESPACE
-47481cd0a6e17bc8e4f9d898a79f6c48 *NEWS.md
+8b7ed641b650ae6dacfdc76eb9e3b5a7 *NEWS.md
 fff7e4d602c1146ae0d441e99fa940eb *R/RcppExports.R
 42d8fd93e7ceece7dc4c7182c6b87521 *R/engine.R
 891d151069a6cd9a1ce97dcb264163fe *R/engine.utils.R
@@ -23,10 +23,10 @@ eca61520957706ef9549d1940dab271e *inst/extdata/plot-knitr-png.lisp
 bdff6cf5a4e8cf70b1f972788b72f552 *inst/extdata/plot2d-ref.png
 bb3d360196d8356d1f66c6084c7cad74 *inst/extdata/plot3d-ref.png
 4ac7280f7a744c157f4587679223e192 *inst/extdata/rds.lisp
-b39f0d7955f2b09a23e19e3478ad4adb *inst/extdata/result.md
+5a3d7d5ff4de9b43a2f6fa2e9e1f4755 *inst/extdata/result.md
 eb778188b6802cec519b2479141159a3 *inst/extdata/test-forms.lisp
-949b5a9ea9c4a3c35aea761e2b0d9725 *inst/extdata/test.Rmd
-e9b322962c5f59bddcade334e0c0e9d9 *inst/extdata/test.html
+c5144f530c1b43323abf00cee5c9c254 *inst/extdata/test.Rmd
+b1ef4fd4467f17855fad0cf553a2e779 *inst/extdata/test.html
 edcab9cf51ab9821e62a340cadfc3a07 *inst/extdata/test.lisp
 17a6f8a30ecc23ada16773e86cb506cb *man/maxima.engine.Rd
 602b8fce2bf94be21698c9c68df0d950 *man/maxima.options.Rd
@@ -43,7 +43,7 @@ fda3ca7cea2691591292b5579c9fbe2b *tests/testthat/fixtures/test_ask_user_expected
 4b0428638d5af91737834ccd0905d9ad *tests/testthat/fixtures/test_execute_expected_list_2.rds
 5834867ce099d59a6be2e9b18ff465ea *tests/testthat/fixtures/test_load_expected_list.rds
 459051e9f0f358ff5d76f7519679443b *tests/testthat/test-apropos.R
-a0ca2cbcdb5e0a51fe1275de3d005833 *tests/testthat/test-ask-user.R
+888dee2c8d808da449d8ffe397e6d683 *tests/testthat/test-ask-user.R
 e84656c13c3a0e3d779ccfbb76163791 *tests/testthat/test-engine.R
 2e71a9f586523b75880ab114ba527575 *tests/testthat/test-errors.R
 f66ad68588986ce3b6d93e7177e52d7b *tests/testthat/test-execute.R
